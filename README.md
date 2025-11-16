@@ -33,6 +33,7 @@ Run the following file:
 ```bash
 start_app.bat
 ```
+as administrator!!
 
 The launcher will:
 
@@ -49,6 +50,8 @@ Once started, open this URL in your browser:
 ```
 http://localhost:8080
 ```
+
+All files are located in the zip folder so just download that
 
 ### Running Manually (Developer Mode)
 
