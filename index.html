@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Roommate Bills — Budget Manager</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<main class="container">
+		<header class="app-header">
+			<h1>Roommate Bills</h1>
+			<div class="year-select">
+				<label for="yearSelect">Year</label>
+				<select id="yearSelect"></select>
+			</div>
+		</header>
+
+		<nav class="month-nav" id="monthNav"></nav>
+
+		<section id="balancesSection" class="card">
+			<h2>Balances</h2>
+			<div id="balances"></div>
+		</section>
+
+		<section id="addBillSection" class="card">
+			<h2>Add Bill</h2>
+			<form id="billForm">
+				<div class="grid">
+					<label>
+						<span>Payer</span>
+						<select id="payer" required></select>
+					</label>
+					<label>
+						<span>Description</span>
+						<input id="description" type="text" placeholder="e.g. Internet" required />
+					</label>
+				</div>
+				<div class="grid">
+					<label>
+						<span>Amount</span>
+						<input id="amount" type="number" min="0" step="0.01" placeholder="0.00" required />
+					</label>
+					<label>
+						<span>Date</span>
+						<input id="date" type="date" required />
+					</label>
+				</div>
+				<details>
+					<summary>Split settings</summary>
+					<p>By default, bills are split evenly among all roommates. You can toggle participants below.</p>
+					<div id="participants" class="participants"></div>
+				</details>
+				<button type="submit">Add Bill</button>
+			</form>
+		</section>
+
+		<section id="billsSection" class="card">
+			<h2>Monthly Bills</h2>
+			<table id="billsTable">
+				<thead>
+					<tr>
+						<th>Date</th>
+						<th>Description</th>
+						<th>Payer</th>
+						<th>Amount</th>
+						<th>Split</th>
+						<th></th>
+					</tr>
+				</thead>
+				<tbody></tbody>
+			</table>
+		</section>
+
+		<section id="settlementsSection" class="card">
+			<h2>Suggested Settlements</h2>
+			<div id="settlements"></div>
+		</section>
+
+		<section id="paymentsSection" class="card">
+			<h2>Payments</h2>
+			<form id="paymentForm" class="grid">
+				<label>
+					<span>From</span>
+					<select id="payFrom"></select>
+				</label>
+				<label>
+					<span>To</span>
+					<select id="payTo"></select>
+				</label>
+				<label>
+					<span>Amount</span>
+					<input id="payAmount" type="number" min="0" step="0.01" placeholder="0.00" required />
+				</label>
+				<label>
+					<span>Date</span>
+					<input id="payDate" type="date" required />
+				</label>
+				<button type="submit">Record Payment</button>
+			</form>
+			<table id="paymentsTable">
+				<thead>
+					<tr>
+						<th>Date</th>
+						<th>From</th>
+						<th>To</th>
+						<th>Amount</th>
+						<th></th>
+					</tr>
+				</thead>
+				<tbody></tbody>
+			</table>
+		</section>
+
+		<footer class="app-footer">
+			<details>
+				<summary>Roommates & Settings</summary>
+				<form id="settingsForm">
+					<fieldset>
+						<label>Roommate 1 <input type="text" id="rm1" placeholder="Name" required></label>
+						<label>Roommate 2 <input type="text" id="rm2" placeholder="Name" required></label>
+						<label>Roommate 3 <input type="text" id="rm3" placeholder="Name" required></label>
+					</fieldset>
+					<div class="grid">
+						<button type="submit">Save</button>
+						<button type="button" id="resetYear" class="secondary">Reset Current Month</button>
+						<button type="button" id="exportData" class="contrast">Export</button>
+						<label for="importFile" class="button outline">Import <input id="importFile" type="file" accept="application/json" hidden></label>
+					</div>
+				</form>
+			</details>
+			<p class="fineprint">Data is stored locally on this device.</p>
+		</footer>
+	</main>
+
+	<script src="app.js"></script>
+</body>
+</html>
+
+

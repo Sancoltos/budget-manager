@@ -1,0 +1,123 @@
+{
+  "roommates": [
+    "Adam",
+    "David",
+    "Wesley"
+  ],
+  "years": {
+    "2025": {
+      "months": {
+        "0": {
+          "bills": [],
+          "payments": []
+        },
+        "1": {
+          "bills": [],
+          "payments": []
+        },
+        "2": {
+          "bills": [],
+          "payments": []
+        },
+        "3": {
+          "bills": [],
+          "payments": []
+        },
+        "4": {
+          "bills": [],
+          "payments": []
+        },
+        "5": {
+          "bills": [],
+          "payments": []
+        },
+        "6": {
+          "bills": [],
+          "payments": []
+        },
+        "7": {
+          "bills": [],
+          "payments": []
+        },
+        "8": {
+          "bills": [
+            {
+              "id": "2pj0s7ng",
+              "dateISO": "2025-09-24",
+              "description": "internet",
+              "payerIndex": 2,
+              "amountCents": 10000,
+              "participants": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "id": "g4qz10hh",
+              "dateISO": "2025-09-24",
+              "description": "Hydro",
+              "payerIndex": 0,
+              "amountCents": 10000,
+              "participants": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "id": "4719mbov",
+              "dateISO": "2025-09-24",
+              "description": "water",
+              "payerIndex": 1,
+              "amountCents": 9000,
+              "participants": [
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "payments": []
+        },
+        "9": {
+          "bills": [],
+          "payments": []
+        },
+        "10": {
+          "bills": [
+            {
+              "id": "ejw90quo",
+              "dateISO": "2025-11-16",
+              "description": "Hydro",
+              "payerIndex": 0,
+              "amountCents": 2000,
+              "participants": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "id": "emvtqmoz",
+              "dateISO": "2025-11-16",
+              "description": "Internet",
+              "payerIndex": 1,
+              "amountCents": 4100,
+              "participants": [
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "payments": []
+        },
+        "11": {
+          "bills": [],
+          "payments": []
+        }
+      }
+    }
+  }
+}

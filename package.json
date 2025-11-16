@@ -1,0 +1,15 @@
+{
+	"name": "roommate-bills",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Static roommate bill splitter with optional server persistence",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"express": "^4.19.2"
+	}
+}
+
+

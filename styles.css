@@ -1,0 +1,102 @@
+:root {
+	--spacing-xxs: 4px;
+	--spacing-xs: 8px;
+	--spacing-s: 12px;
+	--spacing-m: 16px;
+	--spacing-l: 24px;
+	--spacing-xl: 32px;
+}
+
+body {
+	font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.container {
+	max-width: 1000px;
+}
+
+.app-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--spacing-l);
+	margin-top: var(--spacing-l);
+	margin-bottom: var(--spacing-m);
+}
+
+.year-select {
+	min-width: 140px;
+}
+
+.month-nav {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: var(--spacing-xs);
+	margin-bottom: var(--spacing-l);
+}
+
+.month-nav button {
+	width: 100%;
+}
+
+.card {
+	margin-bottom: var(--spacing-l);
+}
+
+#balances {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: var(--spacing-m);
+}
+
+.balance {
+	border-radius: 8px;
+	padding: var(--spacing-m);
+	background: var(--pico-background-color);
+	box-shadow: var(--pico-card-box-shadow);
+}
+
+.balance .name {
+	font-weight: 600;
+	display: block;
+	margin-bottom: var(--spacing-xs);
+}
+
+.balance .amount {
+	font-size: 1.25rem;
+}
+
+.participants {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--spacing-s);
+}
+
+.pill {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--spacing-xs);
+	border: 1px solid var(--pico-muted-border-color);
+	border-radius: 999px;
+	padding: 6px 10px;
+}
+
+.pill input[type="checkbox"] {
+	margin: 0;
+}
+
+table td, table th {
+	white-space: nowrap;
+}
+
+.fineprint {
+	color: var(--pico-muted-color);
+	font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+	#balances { grid-template-columns: 1fr; }
+	.month-nav { grid-template-columns: repeat(6, 1fr); }
+}
+
+
